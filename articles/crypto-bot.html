@@ -6,6 +6,9 @@
   <title>I Built a Crypto Trading Bot to Get Rich. It Made R22. — Mark Miller</title>
   <meta name="description" content="A brutally honest account of building an automated trading bot on VALR, South Africa's largest crypto exchange. The most expensive R200 investing book I never bought." />
   <link rel="canonical" href="https://markmnyc.github.io/livecv/articles/crypto-bot.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css" />
   <style>
     .article-page { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
@@ -34,8 +37,8 @@
       font-family: var(--font-mono);
       font-size: 0.72rem;
       color: var(--color-accent);
-      background: rgba(0,212,255,0.1);
-      border: 1px solid rgba(0,212,255,0.25);
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
       padding: 0.2rem 0.55rem;
       border-radius: 999px;
     }
@@ -90,7 +93,7 @@
       top: 0.2em;
       bottom: 0.2em;
       width: 3px;
-      background: linear-gradient(180deg, var(--color-primary), var(--color-accent));
+      background: var(--color-primary);
       border-radius: 2px;
     }
 
@@ -131,7 +134,7 @@
       border-left: 3px solid var(--color-primary);
       padding: 0.85rem 1.25rem;
       margin: 2rem 0;
-      background: rgba(0,255,156,0.04);
+      background: var(--color-primary-soft);
       border-radius: 0 var(--radius) var(--radius) 0;
       font-size: 1.1rem;
       font-style: italic;
@@ -184,7 +187,7 @@
 
   <header>
     <nav class="nav">
-      <a class="nav__logo" href="../">&lt;MarkMiller/&gt;</a>
+      <a class="nav__name" href="../">Mark Miller</a>
       <ul class="nav__links">
         <li><a href="../#about">About</a></li>
         <li><a href="../#resume">Resume</a></li>
