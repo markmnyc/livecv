@@ -144,7 +144,7 @@ header {
   letter-spacing: -0.025em;
 }
 
-.hero__title-accent { color: var(--color-text-muted); font-weight: 400; }
+.hero__title-accent { display: block; margin-top: 0.4rem; font-size: 0.62em; line-height: 1.25; letter-spacing: -0.015em; color: var(--color-text-muted); font-weight: 400; }
 
 .hero__subtitle {
   font-size: 1.2rem;
