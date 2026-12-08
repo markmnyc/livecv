@@ -734,3 +734,14 @@ header {
   .hero__cta { flex-direction: column; }
   .hero__cta .btn { width: 100%; text-align: center; }
 }
+
+/* Sub-group label inside a timeline role */
+.timeline__group {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+  margin: 1rem 0 0.25rem;
+  line-height: 1.5;
+}
