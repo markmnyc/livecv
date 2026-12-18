@@ -745,3 +745,21 @@ header {
   margin: 1rem 0 0.25rem;
   line-height: 1.5;
 }
+
+/* CV download buttons in the Resume section */
+.cv-download {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 2.5rem;
+}
+.cv-download__label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+.cv-download__buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.cv-download .btn::before { content: "\2193\00a0"; }
